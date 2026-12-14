@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Звичка: трекер звичок для школярів і студентів</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30">звичка</a>
+      <nav class="nav" aria-label="Головне меню">
+        <a href="index.html#how">Як це працює</a>
+        <a href="index.html#progress">Твій прогрес</a>
+        <a href="tracker.html">Трекер</a>
+        <a href="design.html">Дизайн</a>
+      </nav>
+      <a class="btn btn-small" href="tracker.html">Почати</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Головний екран -->
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Тримай звичку довше, ніж тиждень</h1>
+        <p class="lead">Додай звички, відмічай їх щодня одним натиском і дивись, скільки днів поспіль тримаєшся. Без оплати й у своєму темпі.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tracker.html">Почати безкоштовно</a>
+          <a class="btn btn-ghost" href="#how">Як це працює</a>
+        </div>
+      </div>
+
+      <div class="preview" aria-label="Приклад трекера">
+        <div class="preview-head">
+          <p class="preview-title">Сьогодні</p>
+          <span class="pill">7 днів поспіль</span>
+        </div>
+        <ul class="preview-list">
+          <li class="is-done"><span class="box"></span>Пити 8 склянок води</li>
+          <li class="is-done"><span class="box"></span>Читати 20 хвилин</li>
+          <li><span class="box"></span>Зарядка 10 хвилин</li>
+        </ul>
+        <p class="preview-note">Нагадування о 20:00</p>
+      </div>
+    </section>
+
+    <!-- Інформаційний блок: три кроки -->
+    <section class="section container" id="how">
+      <p class="label">Як це працює</p>
+      <h2>Три кроки до звички</h2>
+      <div class="steps">
+        <article class="step">
+          <img src="img/step-add.svg" alt="Іконка: додати звичку" width="48" height="48">
+          <h3>1. Додай звичку</h3>
+          <p>Вода, читання, зарядка, сон: обери зі списку або впиши свою.</p>
+        </article>
+        <article class="step">
+          <img src="img/step-check.svg" alt="Іконка: позначка за день" width="48" height="48">
+          <h3>2. Відмічай щодня</h3>
+          <p>Один натиск, і день зараховано. О 20:00 трекер нагадає, якщо ти ще не відмітив.</p>
+        </article>
+        <article class="step">
+          <img src="img/step-streak.svg" alt="Іконка: серія днів" width="48" height="48">
+          <h3>3. Дивись на серію</h3>
+          <p>Календар з галочками й лічильник днів поспіль показують, скільки ти вже пройшов.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Інформаційний блок: прогрес -->
+    <section class="progress" id="progress">
+      <div class="container progress-inner">
+        <div class="progress-text">
+          <p class="label label-lime">Твій прогрес</p>
+          <h2>Твій прогрес на виду</h2>
+          <p>Коли бачиш серію, кидати шкода. Пропустив день? Серія почнеться заново, а календар збереже все, що ти вже зробив.</p>
+          <div class="stat-cards">
+            <div class="stat">
+              <p class="stat-big">7 днів поспіль</p>
+              <p>Найдовша серія: 12 днів.</p>
+            </div>
+            <div class="stat">
+              <p class="stat-big">Нагадування о 20:00</p>
+              <p>Приходить, лише якщо звичку на сьогодні ще не відмічено.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="calendar" aria-label="Календар звички на грудень">
+          <p class="calendar-title">Грудень 2026</p>
+          <ul class="calendar-grid">
+            <li class="day-name">Пн</li>
+            <li class="day-name">Вт</li>
+            <li class="day-name">Ср</li>
+            <li class="day-name">Чт</li>
+            <li class="day-name">Пт</li>
+            <li class="day-name">Сб</li>
+            <li class="day-name">Нд</li>
+            <li class="empty"></li>
+            <li class="is-done">1</li>
+            <li class="is-done">2</li>
+            <li class="is-done">3</li>
+            <li class="is-done">4</li>
+            <li class="is-done">5</li>
+            <li class="is-miss">6</li>
+            <li class="is-done">7</li>
+            <li class="is-done">8</li>
+            <li class="is-done">9</li>
+            <li class="is-done">10</li>
+            <li class="is-done">11</li>
+            <li class="is-done">12</li>
+            <li class="is-done">13</li>
+            <li class="is-today">14</li>
+            <li>15</li>
+            <li>16</li>
+            <li>17</li>
+            <li>18</li>
+            <li>19</li>
+            <li>20</li>
+            <li>21</li>
+            <li>22</li>
+            <li>23</li>
+            <li>24</li>
+            <li>25</li>
+            <li>26</li>
+            <li>27</li>
+            <li>28</li>
+            <li>29</li>
+            <li>30</li>
+            <li>31</li>
+          </ul>
+          <ul class="legend">
+            <li><span class="dot dot-done"></span>Відмічено</li>
+            <li><span class="dot dot-miss"></span>Пропуск</li>
+            <li><span class="dot dot-today"></span>Сьогодні</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Заклик до дії -->
+    <section class="cta container">
+      <h2>Почни сьогодні</h2>
+      <p>Першу звичку можна додати за хвилину.</p>
+      <a class="btn" href="tracker.html">Почати безкоштовно</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30">звичка</a>
+          <p>Трекер звичок для школярів і студентів.</p>
+        </div>
+        <div>
+          <p class="footer-title">Сторінки</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="tracker.html">Мій трекер</a></li>
+            <li><a href="design.html">Обґрунтування дизайну</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Контакти</p>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@zvychka.ua">hello@zvychka.ua</a></li>
+            <li><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Звичка. Навчальний проєкт, Довгаль Богдан.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

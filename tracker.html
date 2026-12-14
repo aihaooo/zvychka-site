@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мій трекер · Звичка</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30">звичка</a>
+      <nav class="nav" aria-label="Головне меню">
+        <a href="index.html#how">Як це працює</a>
+        <a href="index.html#progress">Твій прогрес</a>
+        <a href="tracker.html" aria-current="page">Трекер</a>
+        <a href="design.html">Дизайн</a>
+      </nav>
+      <a class="btn btn-small" href="tracker.html">Почати</a>
+    </div>
+  </header>
+
+  <main class="container page">
+
+    <section class="page-head">
+      <p class="label">Понеділок, 14 грудня</p>
+      <h1>Мій трекер</h1>
+      <p class="lead">Відмічай те, що вже зробив сьогодні. Це демоверсія: після перезавантаження сторінки позначки скидаються.</p>
+    </section>
+
+    <div class="tracker-layout">
+
+      <section class="card today">
+        <h2>Звички на сьогодні</h2>
+        <ul class="habit-list">
+          <li>
+            <label class="habit">
+              <input type="checkbox" checked>
+              <span class="habit-box"></span>
+              <span class="habit-name">Пити 8 склянок води</span>
+            </label>
+          </li>
+          <li>
+            <label class="habit">
+              <input type="checkbox" checked>
+              <span class="habit-box"></span>
+              <span class="habit-name">Читати 20 хвилин</span>
+            </label>
+          </li>
+          <li>
+            <label class="habit">
+              <input type="checkbox">
+              <span class="habit-box"></span>
+              <span class="habit-name">Зарядка 10 хвилин</span>
+            </label>
+          </li>
+          <li>
+            <label class="habit">
+              <input type="checkbox">
+              <span class="habit-box"></span>
+              <span class="habit-name">Лягти спати до 23:30</span>
+            </label>
+          </li>
+        </ul>
+        <p class="done-count">Виконано: </p>
+      </section>
+
+      <aside class="tracker-side">
+        <section class="card card-dark">
+          <p class="label label-lime">Серія</p>
+          <p class="streak">7 днів поспіль</p>
+          <p>Найдовша серія: 12 днів.</p>
+        </section>
+
+        <section class="card">
+          <h2>Останні 7 днів</h2>
+          <ul class="week-grid">
+            <li class="is-done">Вт<span>8</span></li>
+            <li class="is-done">Ср<span>9</span></li>
+            <li class="is-done">Чт<span>10</span></li>
+            <li class="is-done">Пт<span>11</span></li>
+            <li class="is-done">Сб<span>12</span></li>
+            <li class="is-done">Нд<span>13</span></li>
+            <li class="is-today">Пн<span>14</span></li>
+          </ul>
+          <p class="small">Шість днів із семи відмічені, сьогодні ще можна встигнути.</p>
+        </section>
+
+        <section class="card">
+          <h2>Нагадування</h2>
+          <p class="reminder-time">20:00</p>
+          <p class="small">Приходить, лише якщо звичку на сьогодні ще не відмічено.</p>
+        </section>
+      </aside>
+
+    </div>
+
+    <p class="back"><a class="btn btn-ghost" href="index.html">Повернутися на головну</a></p>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30">звичка</a>
+          <p>Трекер звичок для школярів і студентів.</p>
+        </div>
+        <div>
+          <p class="footer-title">Сторінки</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="tracker.html">Мій трекер</a></li>
+            <li><a href="design.html">Обґрунтування дизайну</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Контакти</p>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@zvychka.ua">hello@zvychka.ua</a></li>
+            <li><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Звичка. Навчальний проєкт, Довгаль Богдан.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

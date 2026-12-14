@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Звичка: обґрунтування дизайну та UX</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30">звичка</a>
+      <nav class="nav" aria-label="Головне меню">
+        <a href="index.html#how">Як це працює</a>
+        <a href="index.html#progress">Твій прогрес</a>
+        <a href="tracker.html">Трекер</a>
+        <a href="design.html" aria-current="page">Дизайн</a>
+      </nav>
+      <a class="btn btn-small" href="tracker.html">Почати</a>
+    </div>
+  </header>
+
+  <main class="container page">
+
+    <section class="design-hero">
+      <h1>Звичка</h1>
+      <p class="subtitle">Обґрунтування дизайну та UX</p>
+      <p class="design-hero-text">Сайт «Звичка» допомагає школярам і студентам 15–25 років тримати звички. Людина додає звички, щодня ставить позначку й бачить, скільки днів поспіль тримається. Ця сторінка пояснює, чому в сайту саме такі кольори, шрифти й структура.</p>
+    </section>
+
+    <section class="block">
+      <p class="label">Розділ 1</p>
+      <h2>Кольорова гама</h2>
+
+      <div class="colors">
+        <article class="color-card">
+          <div class="swatch swatch-dark"></div>
+          <div class="color-info">
+            <h3>Основний</h3>
+            <p class="hex">#19271E · темно-зелений</p>
+            <p>Ним написані заголовки й текст, і ним же залиті темні блоки. Він майже чорний, але м’якший: текст читається так само чітко, а сторінка не здається важкою.</p>
+          </div>
+        </article>
+
+        <article class="color-card">
+          <div class="swatch swatch-light"></div>
+          <div class="color-info">
+            <h3>Фоновий</h3>
+            <p class="hex">#F6F8F2 · світлий</p>
+            <p>Трохи тепліший за чистий білий і менше сліпить, коли сайт відкривають з телефона ввечері.</p>
+          </div>
+        </article>
+
+        <article class="color-card">
+          <div class="swatch swatch-lime"></div>
+          <div class="color-info">
+            <h3>Акцентний</h3>
+            <p class="hex">#B5F36D · лайм</p>
+            <p>Колір галочки «зроблено». Ним виділені лише кнопка «Почати» та позначки в трекері, тому погляд одразу знаходить, куди натиснути.</p>
+          </div>
+        </article>
+
+        <article class="color-card">
+          <div class="swatch swatch-green"></div>
+          <div class="color-info">
+            <h3>Додатковий</h3>
+            <p class="hex">#287346 · зелений</p>
+            <p>Ним написані підписи над розділами й посилання.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="why">
+        <h3>Чому це підходить аудиторії</h3>
+        <p>Зелений асоціюється з ростом і звичним «готово», а трекер якраз про те, щоб щодня відмічати зроблене. Світлий фон і один яскравий акцент лишають сторінку спокійною: ніщо не відволікає від кнопки старту. Школярі й студенти сидять з телефона й гортають швидко, тому важливе має бути помітним з першого погляду.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <p class="label">Розділ 2</p>
+      <h2>Типографіка</h2>
+
+      <div class="fonts">
+        <article class="font-card">
+          <p class="specimen specimen-bold">Aa</p>
+          <h3>Заголовки: Inter, товщина 800</h3>
+          <p>Inter створювали для екранів: малі літери в нього великі, тому заголовок добре читається навіть на маленькому телефоні.</p>
+        </article>
+
+        <article class="font-card">
+          <p class="specimen specimen-regular">Aa</p>
+          <h3>Основний текст: Inter, товщина 400</h3>
+          <p>17 пікселів, спокійний сірий колір. Жирні заголовки й сірий текст відділяють головне від подробиць, і головне видно за секунду.</p>
+        </article>
+      </div>
+
+      <div class="why">
+        <h3>Чому один шрифт</h3>
+        <p>Одна гарнітура у двох накресленнях тримає сторінку цілісною і вантажиться швидше, ніж два різні шрифти. Inter підтримує кирилицю, тому українські «ї», «є», «ґ» виглядають так само, як решта літер.</p>
+      </div>
+
+      <div class="demo">
+        <p class="demo-label">Приклад на сторінці</p>
+        <h3 class="demo-title">Сім днів поспіль</h3>
+        <p>Відмічай звичку щодня одним натиском. Трекер сам рахує серію і нагадує ввечері, якщо ти ще не встиг.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <p class="label">Розділ 3</p>
+      <h2>Зручність користування (UX)</h2>
+
+      <div class="ux">
+        <div class="problem">
+          <p class="problem-label">Проблема користувача</p>
+          <p class="problem-title">Люди починають нову звичку й кидають її через тиждень.</p>
+          <p>Вони забувають про неї і не бачать свого прогресу.</p>
+
+          <div class="mini-tracker" aria-label="Приклад трекера">
+            <p class="mini-tracker-head">Пити воду <span>7 днів поспіль</span></p>
+            <ul class="mini-week">
+              <li>Пн</li><li>Вт</li><li>Ср</li><li>Чт</li><li>Пт</li><li>Сб</li><li>Нд</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solutions">
+          <h3>Як структура макета це вирішує</h3>
+          <ul>
+            <li><strong>Кнопка «Почати» у шапці й на першому екрані.</strong> Від входу на сайт до старту один клік, платити нічого не треба.</li>
+            <li><strong>Приклад трекера замість картинки.</strong> За кілька секунд зрозуміло, як він працює, довгий текст читати не треба.</li>
+            <li><strong>Серія «7 днів поспіль» і календар з галочками.</strong> Прогрес видно одразу, і кидати стає шкода.</li>
+            <li><strong>Нагадування о 20:00.</strong> Тримати звичку в голові не треба.</li>
+            <li><strong>Позначка одним натиском.</strong> На телефоні трекер показує лише сьогоднішні звички, без дрібної таблиці.</li>
+            <li><strong>Головне на одній сторінці.</strong> Пункти меню «Як це працює» і «Твій прогрес» прокручують до блоків головної, а з будь-якої сторінки на головну веде логотип.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="30" height="30">звичка</a>
+          <p>Трекер звичок для школярів і студентів.</p>
+        </div>
+        <div>
+          <p class="footer-title">Сторінки</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="tracker.html">Мій трекер</a></li>
+            <li><a href="design.html">Обґрунтування дизайну</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Контакти</p>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@zvychka.ua">hello@zvychka.ua</a></li>
+            <li><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Звичка. Навчальний проєкт, Довгаль Богдан.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
